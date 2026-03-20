@@ -1,4 +1,4 @@
-snapd (2.68.3-4) unstable; urgency=medium
+snapd (2.68.Policorp-4) unstable; urgency=medium
 
   * Added to the Policorp repository
   * data/systemd-tmpfiles: protect the per-snap tmp
