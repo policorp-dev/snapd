@@ -1,3 +1,11 @@
+snapd (2.68.3-4) unstable; urgency=medium
+
+  * Added to the Policorp repository
+  * data/systemd-tmpfiles: protect the per-snap tmp
+  * data: more precise prune pattern for tmpfiles (CVE-2026-3888)
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Fri, 20 Mar 2026 12:52:08 -0300
+
 snapd (2.68.3-3) unstable; urgency=medium
 
   [ Zygmunt Krynicki ]
