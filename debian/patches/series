@@ -3,3 +3,5 @@
 0010-man-page-sections.patch
 multilib.patch
 0005-Add-Debian-Trixie-to-autopkgtest-entries.patch
+data-systemd-tmpfiles-protect-the-per-snap-tmp-16197.patch
+data-more-precise-prune-pattern-for-tmpfiles.patch
