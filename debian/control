@@ -1,9 +1,7 @@
 Source: snapd
 Section: devel
 Priority: optional
-Maintainer: Michael Hudson-Doyle <mwhudson@debian.org>
-Uploaders: Zygmunt Krynicki <me@zygoon.pl>,
-           Michael Vogt <mvo@debian.org>
+Maintainer: Edson Juliano Drosdeck <edson@policorp.com.br>
 Build-Depends: debhelper (>= 13),
                debhelper-compat (= 13),
                dh-apparmor,
