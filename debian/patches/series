@@ -1,0 +1,5 @@
+0004-cmd-snap-skip-tests-depending-on-text-wrapping.patch
+0007-i18n-use-dummy-localizations-to-avoid-dependencies.patch
+0010-man-page-sections.patch
+multilib.patch
+0005-Add-Debian-Trixie-to-autopkgtest-entries.patch
